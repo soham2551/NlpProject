@@ -1,0 +1,63 @@
+==================================================
+NAMED ENTITY RECOGNITION RESULTS
+==================================================
+
+PERSONS:
+ - Al Nassr
+ - Amazon
+ - Apple
+ - Cristiano Ronaldo
+ - Elon
+ - Emmanuel Macron
+ - Facebook
+ - Jeff Bezos
+ - Joe Biden
+ - Johns Hopkins University
+ - Lionel Messi
+ - Mark Zuckerberg
+ - Microsoft
+ - Narendra Modi
+ - Netflix
+ - Sundar Pichai
+ - Tim Cook
+
+ORGANIZATIONS:
+ - AI
+ - CEO
+ - FIFA
+ - Harvard University
+ - Inter Miami
+ - Meta
+ - NASA
+ - OpenAI
+ - Oxford University
+ - SpaceX
+ - United Nations
+ - World
+
+LOCATIONS:
+ - Berlin
+ - California
+ - Cupertino
+ - Europe
+ - France
+ - French
+ - Geneva
+ - Germany
+ - Google
+ - India
+ - London
+ - Mars
+ - Musk
+ - New York
+ - North America
+ - Paris
+ - Riyadh
+ - San Francisco
+ - Seoul
+ - South Korea
+ - Switzerland
+ - Tesla
+ - United States
+
+==================================================
